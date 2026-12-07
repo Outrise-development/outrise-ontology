@@ -2,6 +2,8 @@
 
 此试作用于审阅 Outrise 新工作台的视觉与交互方向。它是独立 Vite 入口，不替换现有 Console，也不代表完整改造计划已经实施。
 
+同一独立分支已增加[产品管理 Console Demo](../catalog/README.md)，可打开 <http://127.0.0.1:4330/catalog.html>；两个页面通过左侧导航互通。
+
 ## 启动与隔离
 
 在 `apps/product-console` 执行：

@@ -113,7 +113,7 @@ function Studio() {
       <div className="studio-logo"><span className="logo-symbol"><AppstoreOutlined/></span><strong>{t.wordmark}</strong></div>
       <div className="sidebar-tagline">{t.tagline}</div>
       <nav className="global-nav" aria-label={t.workspace}>
-        <button className="active" onClick={() => setView('compose')}><AppstoreOutlined/>{t.workspace}<span className="active-dot"/></button>
+        <button className="active" onClick={() => { window.location.href = './catalog.html'; }}><AppstoreOutlined/>{t.workspace}<span className="active-dot"/></button>
         <button onClick={openAssets}><FolderOpenOutlined/>{t.shared}</button>
         <Tooltip title={t.otherPage}><button disabled><CheckCircleOutlined/>{t.inbox}</button></Tooltip>
       </nav>
