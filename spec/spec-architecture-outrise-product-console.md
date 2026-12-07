@@ -2,12 +2,14 @@
 title: Outrise 本地产品管理 Agentic Console MVP
 version: "1.0"
 date_created: 2026-11-01
-last_updated: 2026-11-01
+last_updated: 2026-12-06
 owner: Outrise
 tags: [architecture, product-management, agentic-system, markdown, local-mvp]
 ---
 
 # Introduction
+
+后续版本的范围以用户最新确认的[管理／生产工作流分离原则](../apps/product-console/docs/workflow-boundaries.md)为准：当前优先资料输入和管理，AI 优化、自动化与制作归入独立生产工作流。本文原有端到端链路保留为总体能力背景，不表示这些步骤必须出现在同一个管理页面或纳入同一轮开发。
 
 本规范定义 Outrise 以产品管理为第一个业务场景的本地 Agentic Console。人和 Agent 共同读取并维护同一套 Markdown 产品事实、策略、素材记录和平台 Listing 草稿。规范面向开发者、业务负责人和合作 Agent；实施细节见应用内协议与验收文档。
 
