@@ -1,0 +1,19 @@
+# Full local runtime, including optional branches used by repository tools.
+# Keep imported upstream requirements unchanged.
+-r skills/ppt-master/requirements.txt
+-r docs/presentations/outrise-company-introduction/brand-assets/outrise-vi-v1/tools/requirements-fonts.txt
+
+playwright
+tiktoken>=0.7.0
+cairosvg
+svglib
+reportlab
+stable-ts
+pdfplumber
+pypdfium2
+
+# Intel macOS wheels and PyTorch's NumPy 1.x bridge.
+numpy<2; sys_platform == "darwin" and platform_machine == "x86_64"
+torch==2.2.2; sys_platform == "darwin" and platform_machine == "x86_64"
+torchaudio==2.2.2; sys_platform == "darwin" and platform_machine == "x86_64"
+numba==0.60.0; sys_platform == "darwin" and platform_machine == "x86_64"
