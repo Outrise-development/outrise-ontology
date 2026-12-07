@@ -15,3 +15,4 @@
 .brief-error{color:#a94536;font-size:12px;line-height:1.8;margin-top:8px}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 .creative-copy>p{white-space:pre-line;overflow-wrap:anywhere}
+@media (min-width:761px) and (max-width:1080px){.global-nav button{font-size:12px;gap:6px;padding:9px 7px;white-space:nowrap}.global-nav .active-dot{display:none}}
