@@ -97,3 +97,7 @@ npm run agent -- validate --workspace C:/path/to/product-workspace
 本期为本机可信用户使用，不包含登录、团队权限隔离、云部署、MongoDB、对象存储接入、内置模型 API、平台授权、真实发布和库存同步。HTTP 服务有 loopback、Host 和 Origin 限制；`human`/`agent` 是协作身份，不构成抵御同机恶意进程的认证系统。
 
 前端采用 React、Refine、Ant Design；富文本编辑采用 Milkdown，保留 Markdown 源。Express 提供本地文件访问、校验、并发保护和事件更新。未来可替换存储适配器接入对象存储，以 MongoDB 保存检索投影，并增加平台连接器；Markdown 协议及业务服务边界继续保留。
+
+## 品牌与产品管理交互预览
+
+新增独立入口 `management.html`，用于先审阅品牌档案、产品目录和 SKU 侧栏交互。运行 `npm run dev:studio`，访问 http://127.0.0.1:4330/management.html 。修改只保存为浏览器 MD 草稿。参见 [预览说明](docs/management-preview.md)。

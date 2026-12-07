@@ -6,5 +6,5 @@ export default defineConfig({
   cacheDir: '.local/studio-vite-cache',
   server: { host: '127.0.0.1', port: 4330, strictPort: true },
   preview: { host: '127.0.0.1', port: 4330, strictPort: true },
-  build: { outDir: 'dist-studio', rollupOptions: { input: ['studio.html', 'catalog.html'] } },
+  build: { outDir: 'dist-studio', rollupOptions: { input: ['studio.html', 'catalog.html', 'management.html'] } },
 });
